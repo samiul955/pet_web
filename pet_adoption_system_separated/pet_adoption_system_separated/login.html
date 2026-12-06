@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <meta name="description" content="Sign in to your PetCare account.">
+  <title>Sign in | PetCare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <nav class="auth-nav">
+    <a class="logo" href="index.html" aria-label="PetCare home"><span class="logo-mark" aria-hidden="true">🐾</span> PetCare</a>
+    <a class="auth-home-link" href="register.html">Create account <span aria-hidden="true">→</span></a>
+  </nav>
+
+  <main class="auth-layout">
+    <section class="auth-story" aria-label="Welcome to PetCare">
+      <div class="auth-story-copy">
+        <span class="auth-kicker"><span class="auth-kicker-dot"></span> A little love goes a long way</span>
+        <h1>There’s a new best friend <em>waiting for you.</em></h1>
+        <p>Sign in to apply for an available pet or add a pet through your assigned shelter.</p>
+      </div>
+      <div class="auth-art" aria-hidden="true">
+        <div class="auth-art-glow"></div>
+        <div class="auth-paw paw-one">🐾</div>
+        <div class="auth-paw paw-two">✦</div>
+        <div class="auth-pet">🐶</div>
+        <div class="auth-note"><span class="auth-note-icon">♥</span><span><strong>Find your forever friend</strong><small>One small step starts it all</small></span></div>
+      </div>
+      <div class="auth-trust"><span class="trust-avatars" aria-hidden="true"><i>🐕</i><i>🐈</i><i>🐾</i></span><span>Helping pets find caring homes</span></div>
+    </section>
+
+    <section class="auth-panel" aria-labelledby="login-title">
+      <div class="auth-card">
+        <div class="auth-card-mark" aria-hidden="true">✦</div>
+        <p class="auth-overline">YOUR PETCARE ACCOUNT</p>
+        <h2 id="login-title">Welcome back</h2>
+        <p class="auth-subtitle">Sign in with the email address and password on your account.</p>
+        <p id="registrationNotice" class="notice auth-notice" role="status" hidden>Your adopter account is ready. Sign in to continue.</p>
+
+        <form class="auth-form" action="backend/login.php" method="post">
+          <label for="email">Email address</label>
+          <input id="email" type="email" name="email" maxlength="120" placeholder="you@example.com" autocomplete="email" required>
+
+          <label for="password">Password</label>
+          <input id="password" type="password" name="password" autocomplete="current-password" required>
+
+          <button type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+
+        <p class="auth-register">New to PetCare? <a href="register.html">Create an adopter account <span aria-hidden="true">→</span></a></p>
+        <p class="auth-register">Represent a shelter? <a href="shelter-register.html">Create a shelter account <span aria-hidden="true">→</span></a></p>
+        <div class="auth-card-foot"><span aria-hidden="true">♥</span> Every pet deserves a loving home.</div>
+      </div>
+    </section>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>

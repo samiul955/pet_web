@@ -1,0 +1,2 @@
+-- Retired: category and image_path are intentionally not part of the supplied ER diagram.
+-- For an existing database, run align_er_diagram.sql instead.

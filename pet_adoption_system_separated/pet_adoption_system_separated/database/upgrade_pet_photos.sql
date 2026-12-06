@@ -1,0 +1,2 @@
+-- Retired: image_path is intentionally not part of the supplied ER diagram.
+-- For an existing database, run align_er_diagram.sql instead.

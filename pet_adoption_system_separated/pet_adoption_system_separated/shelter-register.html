@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <meta name="description" content="Create a PetCare shelter and staff account.">
+  <title>Create a shelter account | PetCare</title>
+  <link rel="stylesheet" href="css/style.css?v=shelter-link-2">
+</head>
+<body class="auth-page">
+  <nav class="auth-nav">
+    <a class="logo" href="index.html" aria-label="PetCare home"><span class="logo-mark" aria-hidden="true">&#128062;</span> PetCare</a>
+    <a class="auth-home-link" href="login.html">Already have an account? Log in <span aria-hidden="true">→</span></a>
+  </nav>
+  <main class="auth-layout">
+    <section class="auth-story" aria-label="Join PetCare as a shelter">
+      <div class="auth-story-copy">
+        <span class="auth-kicker"><span class="auth-kicker-dot"></span> For shelters and rescue teams</span>
+        <h1>Help every pet find a <em>loving home.</em></h1>
+        <p>Create your shelter profile and staff login. You can then add pets to your own shelter listings.</p>
+      </div>
+      <div class="auth-art" aria-hidden="true"><div class="auth-art-glow"></div><div class="auth-paw paw-one">&#128062;</div><div class="auth-paw paw-two">✦</div><div class="auth-pet">&#128054;</div><div class="auth-note"><span class="auth-note-icon">♥</span><span><strong>Your shelter, one caring community</strong><small>Every listing can change a life</small></span></div></div>
+      <div class="auth-trust"><span class="trust-avatars" aria-hidden="true"><i>🐕</i><i>🐈</i><i>🐾</i></span><span>Helping shelters connect with adopters</span></div>
+    </section>
+    <section class="auth-panel" aria-labelledby="shelter-register-title">
+      <div class="auth-card shelter-register-card">
+        <div class="auth-card-mark" aria-hidden="true">⌂</div>
+        <p class="auth-overline">SHELTER REGISTRATION</p>
+        <h2 id="shelter-register-title">Create a shelter account</h2>
+        <p class="auth-subtitle">Create a shelter profile and connect it to your login. If you are already signed in, your existing account can manage both adoption and shelter work.</p>
+        <p id="shelterRegistrationError" class="notice notice-error auth-notice" role="alert" hidden></p>
+        <p id="existingAccountInfo" class="shelter-account-context" role="status" hidden></p>
+        <form class="auth-form shelter-register-form" action="backend/register.php" method="post">
+          <input type="hidden" name="account_type" value="shelter">
+          <input type="hidden" name="existing_account" id="existingAccountMode" value="0">
+          <input type="hidden" name="csrf_token" id="shelterRegistrationCsrf" value="">
+          <label for="staffName">Your full name</label><input id="staffName" name="name" type="text" maxlength="100" autocomplete="name" required>
+          <label for="staffEmail">Email address</label><input id="staffEmail" name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" required>
+          <label for="staffPhone">Phone <span class="optional-label">(optional)</span></label><input id="staffPhone" name="phone" type="tel" maxlength="30" autocomplete="tel" placeholder="Your contact number">
+          <div class="shelter-fields shelter-register-fields">
+            <div class="account-section-heading"><span aria-hidden="true">✦</span><div><strong>Shelter details</strong><small>This creates the shelter record used by your pet listings.</small></div></div>
+            <label for="shelterName">Shelter name</label><input id="shelterName" name="shelter_name" type="text" maxlength="150" autocomplete="organization" placeholder="e.g. Happy Tails Rescue" required>
+            <label for="shelterAddress">Shelter address</label><input id="shelterAddress" name="shelter_address" type="text" maxlength="255" autocomplete="street-address" placeholder="Street, city, district" required>
+            <div class="form-row">
+              <div><label for="shelterCapacity">Pet capacity</label><input id="shelterCapacity" name="shelter_capacity" type="number" min="1" max="100000" step="1" placeholder="e.g. 40" required></div>
+              <div><label for="shelterPosition">Your position</label><input id="shelterPosition" name="shelter_position" type="text" maxlength="100" value="Shelter Manager" required></div>
+            </div>
+          </div>
+          <label for="staffPassword">Password</label><input id="staffPassword" name="password" type="password" minlength="8" autocomplete="new-password" required>
+          <button type="submit">Create shelter account <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="auth-register">Looking to adopt? <a href="register.html">Create an adopter account <span aria-hidden="true">→</span></a></p>
+        <div class="auth-card-foot"><span aria-hidden="true">♥</span> Pet and capacity records are linked to this shelter.</div>
+      </div>
+    </section>
+  </main>
+  <script src="js/shelter-register.js?v=shelter-link-2"></script>
+</body>
+</html>
